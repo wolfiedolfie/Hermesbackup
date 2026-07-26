@@ -1,0 +1,1 @@
+GitHub backup configured: backs up memories/, SOUL.md, config.yaml to github.com/wolfiedolfie/Hermesbackup. Token stored in /data/.hermes/hermes-backup/.env (chmod 600). state.db excluded. Backup script: /data/.hermes/hermes-backup/backup.sh — NO CRON JOB. User prefers manual backup only: after important chats or when explicitly asked ("بکاپ بگیر").
